@@ -1,0 +1,1 @@
+[Data Science from Scratch\](http://shop.oreilly.com/product/0636920033400.do): First Principles with Python. By Joel Grus. O'Reilly (2015). 
